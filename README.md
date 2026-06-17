@@ -1,119 +1,164 @@
-Hi, I'm Cristian
+# Hi, I'm Cristian
 
-I am building a technical portfolio focused on Power BI, Business Intelligence, Data Analysis and QA Automation.
+I am building a technical portfolio focused on **Power BI**, **Business Intelligence**, **Data Analysis** and **QA Automation**.
 
-My projects are created to demonstrate practical skills such as data modelling, dashboard development, DAX, Power Query, automated UI testing, API testing, test structure and version control with Git.
+My projects are created to demonstrate practical skills in dashboard development, data modelling, DAX, Power Query, UI automation testing, API testing, test framework structure and version control with Git.
 
-About This Portfolio
+---
 
-This portfolio contains projects developed as part of my learning path and career preparation.
+## About This Portfolio
 
-My current focus is to improve my practical skills for junior roles in areas such as:
+This portfolio contains projects created as part of my learning path and career development.
 
-Junior Power BI Developer
-Junior BI Analyst
-Junior Data Analyst
-QA Automation Engineer
-Software Tester with Automation skills
+The purpose of this portfolio is to demonstrate practical technical skills through complete projects, not only theory.
 
-Each project is built to show a complete workflow, from understanding the problem to creating a working technical solution.
+This portfolio covers:
 
-Power BI Projects
-Sales Performance Dashboard
+* Power BI dashboard development
+* Business Intelligence reporting
+* Data cleaning and transformation
+* Data modelling
+* DAX measures
+* UI automation testing
+* API automation testing
+* C# test automation
+* Git and GitHub version control
 
-End-to-end Power BI dashboard project focused on sales performance, product profitability, customer behavior and regional analysis.
+---
 
-Tools used: Power BI, Power Query, DAX, Data Modelling
+## Background
 
-Key skills demonstrated:
+I have over 3 years of experience in QA and I am currently improving my skills in **Power BI**, **Data Analysis** and **QA Automation**.
 
-Data cleaning in Power Query
-Star schema data model
-Fact and dimension tables
-DAX measures
-KPI dashboard design
-Interactive slicers
-Product, customer and regional analysis
-Time intelligence calculations
+I created this portfolio to showcase my ability to build practical projects, structure technical work clearly and demonstrate skills that are relevant for junior technical roles.
 
-Repository: powerbi-sales-performance-dashboard
+My current focus is to grow toward roles such as:
 
-QA Automation Projects
-SauceDemo Playwright C# Automation Framework
+* Junior Power BI Developer
+* Junior BI Analyst
+* Junior Data Analyst
+* QA Automation Engineer
+* Software Tester with Automation skills
 
-UI automation testing framework built with C#, Playwright and NUnit.
+---
 
-This project tests the main user flows from the SauceDemo demo website, including login scenarios, product page validation, cart functionality and checkout flow validation.
+## Power BI Projects
 
-Tools used: C#, .NET, Playwright, NUnit, Visual Studio, Git, GitHub
+### Sales Performance Dashboard
 
-Key skills demonstrated:
+This is an end-to-end Power BI dashboard project built to analyze sales performance, product profitability, customer behavior and regional business performance.
 
-UI automation testing
-Positive and negative login tests
-Product page validation
-Add to cart testing
-Cart page validation
-Checkout flow validation
-Page Object Model structure
-TestBase structure
-Reusable helper methods
-Git version control
+The project was created using **Power BI**, **Power Query**, **DAX** and a **star schema data model**.
 
-Repository: qa-SauceDemo-Playwright-CSharp
+Repository:
 
-JSONPlaceholder API Testing Framework
+[powerbi-sales-performance-dashboard](https://github.com/encristian/powerbi-sales-performance-dashboard)
 
-API automation testing framework built with C#, RestSharp and NUnit.
+This project covers:
 
-This project tests the main API flows from the JSONPlaceholder demo API, including GET, POST, PUT and DELETE requests, status code validation, response body validation and negative test scenarios.
+* Power Query data cleaning
+* Data type conversion
+* Fact and dimension table creation
+* Star schema data modelling
+* One-to-many relationships
+* DAX measure creation
+* Time intelligence calculations
+* KPI dashboard design
+* Interactive slicers
+* Product, customer and regional analysis
 
-Tools used: C#, .NET, RestSharp, NUnit, System.Text.Json, Visual Studio, Git, GitHub
+---
 
-Key skills demonstrated:
+## QA Automation Projects
 
-API automation testing
-GET, POST, PUT and DELETE requests
-Positive and negative API test scenarios
-HTTP status code validation
-JSON response body validation
-Request and response models
-Reusable helper methods
-Assertion helper structure
-Test data separation
-Query parameter testing
-Git version control
+### SauceDemo Playwright C# Automation Framework
 
-Repository: qa-JsonPlaceholder-API-Testing-CSharp
+This is a UI automation testing project built with **C#**, **Playwright** and **NUnit**.
 
-Skills
-Business Intelligence & Data Analysis
-Power BI
-Power Query
-DAX
-Data Modelling
-Star Schema
-KPI Dashboards
-Data Visualization
-Business Analysis
-QA Automation
-C#
-.NET
-Playwright
-NUnit
-RestSharp
-UI Automation Testing
-API Automation Testing
-Page Object Model
-TestBase Structure
-Assertions
-Test Data Management
-Tools
-Visual Studio
-Git
-GitHub
-Power BI Desktop
-Portfolio Goal
+The project tests the main user flows from the SauceDemo demo website, including login scenarios, product page validation, cart functionality and checkout flow validation.
+
+Repository:
+
+[qa-SauceDemo-Playwright-CSharp](https://github.com/encristian/qa-SauceDemo-Playwright-CSharp)
+
+This project covers:
+
+* UI automation testing
+* Positive and negative login scenarios
+* Product page validation
+* Add to cart functionality
+* Cart page validation
+* Checkout flow validation
+* Page Object Model structure
+* TestBase structure
+* Reusable helper methods
+* Git version control
+
+---
+
+### JSONPlaceholder API Testing Framework
+
+This is an API automation testing project built with **C#**, **RestSharp** and **NUnit**.
+
+The project tests the main API flows from the JSONPlaceholder demo API, including GET, POST, PUT and DELETE requests.
+
+Repository:
+
+[qa-JsonPlaceholder-API-Testing-CSharp](https://github.com/encristian/qa-JsonPlaceholder-API-Testing-CSharp)
+
+This project covers:
+
+* API automation testing
+* GET, POST, PUT and DELETE requests
+* Positive and negative API test scenarios
+* HTTP status code validation
+* JSON response body validation
+* Request and response models
+* Reusable helper methods
+* Assertion helper structure
+* Test data separation
+* Query parameter testing
+* Git version control
+
+---
+
+## Skills
+
+### Business Intelligence & Data Analysis
+
+* Power BI
+* Power Query
+* DAX
+* Data Modelling
+* Star Schema
+* KPI Dashboards
+* Data Visualization
+* Business Analysis
+
+### QA Automation
+
+* C#
+* .NET
+* Playwright
+* NUnit
+* RestSharp
+* UI Automation Testing
+* API Automation Testing
+* Page Object Model
+* TestBase Structure
+* Assertions
+* Test Data Management
+
+### Tools
+
+* Power BI Desktop
+* Visual Studio
+* Git
+* GitHub
+
+---
+
+## Portfolio Goal
 
 This portfolio is built to demonstrate my practical skills through real projects.
 
