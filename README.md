@@ -28,7 +28,7 @@ This portfolio covers:
 
 ## Background
 
-I have over 3 years of experience in QA and I am currently improving my skills in **Power BI**, **Data Analysis** and **QA Automation**.
+I have over 2 years of experience in QA and I am currently improving my skills in **Power BI**, **Data Analysis** and **QA Automation**.
 
 I created this portfolio to showcase my ability to build practical projects, structure technical work clearly and demonstrate skills that are relevant for junior technical roles.
 
