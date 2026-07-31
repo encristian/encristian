@@ -355,10 +355,12 @@ This project covers:
 
 ## Portfolio Goal
 
-This portfolio is built to demonstrate my practical technical skills through complete projects.
+This portfolio is built to demonstrate my practical technical skills through complete and well-documented projects.
 
-My main goal is to continue developing my QA Automation skills by building frameworks that cover UI, API, integration, network and end-to-end testing.
+My current goal is to expand my knowledge toward Cybersecurity and SOC Operations by studying networking, Linux and cybersecurity fundamentals through Cisco Networking Academy.
 
-I am also continuing to improve my Power BI and Data Analysis knowledge through practical dashboard and reporting projects.
+At the same time, I continue to develop my QA Automation skills by building projects that cover UI testing, API testing, hybrid UI–API workflows, network validation and end-to-end testing.
 
-This portfolio will be continuously updated as I complete new projects and improve my technical skills.
+My existing Power BI and Data Analysis projects remain part of this portfolio as additional examples of my technical experience.
+
+This portfolio will be continuously updated as I complete new courses, build cybersecurity projects and improve my technical skills.
