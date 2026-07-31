@@ -1,19 +1,26 @@
 # Hi, I'm Cristian
 
-I am a QC Tester with almost 3 years of experience, currently building a technical portfolio focused on QA Automation, Software Testing, Power BI and Data Analysis.
+I am a QA professional with nearly 3 years of experience, currently expanding my technical portfolio toward cybersecurity and Security Operations Center (SOC) roles.
 
-My projects are created to demonstrate practical skills in manual testing, UI automation, API testing, hybrid UI and API automation, test framework development, continuous integration, dashboard development, data modelling and version control with Git.
+I am developing practical skills in networking, Linux, security monitoring, log analysis, threat detection and incident response. As part of this learning path, I am currently completing cybersecurity and networking courses through Cisco Networking Academy and building hands-on SOC projects using tools such as Wazuh.
+
+My QA background has helped me develop a structured and detail-oriented approach to identifying issues, analyzing system behavior, documenting findings and validating technical processes.
+
+Alongside cybersecurity, I continue to strengthen my QA automation skills through practical projects using Python, Selenium, Playwright, API testing and GitHub Actions.
 
 ---
 
 ## About This Portfolio
 
-This portfolio contains projects created as part of my learning path and career development.
+This portfolio contains practical projects created as part of my continuous learning and professional development.
 
-The purpose of this portfolio is to demonstrate practical technical skills through complete projects, not only theory.
+My current projects focus primarily on QA Automation and Software Testing. At the same time, I am expanding my knowledge toward Cybersecurity and SOC Operations by completing networking and cybersecurity courses through Cisco Networking Academy.
 
-This portfolio covers:
+The purpose of this portfolio is to demonstrate practical technical skills through complete projects, documentation and testing scenarios, not only theoretical knowledge.
 
+This portfolio currently covers:
+
+- QA automation and software testing
 - Manual software testing
 - Test planning and test case design
 - Bug reporting
@@ -25,13 +32,17 @@ This portfolio covers:
 - API mocking
 - Cross-browser testing
 - Python test automation
-- C# test automation
-- Continuous integration with GitHub Actions
-- Power BI dashboard development
-- Data cleaning and transformation
-- Data modelling
-- DAX measures
+- Continuous Integration with GitHub Actions
 - Git and GitHub version control
+
+Current learning focus:
+
+- Cybersecurity fundamentals
+- Networking fundamentals
+- SOC concepts
+- Linux fundamentals
+- Cisco Networking Academy courses
+
 
 ---
 
