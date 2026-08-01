@@ -79,6 +79,7 @@ My current career focus includes roles such as:
 - Security Monitoring Analyst
 
 My upcoming cybersecurity projects will focus on SIEM monitoring, Windows security logs, alert investigation, phishing analysis and incident documentation.
+
 ---
 
 ## QA Automation Projects
