@@ -48,30 +48,37 @@ Current learning focus:
 
 ## Background
 
-I have almost 3 years of experience as a QC Tester and I am currently improving my skills in QA Automation, Python, Playwright, Selenium, API Testing, Power BI and Data Analysis.
+I have nearly 3 years of experience as a QC Tester in the gaming industry, working across multiple AAA projects. I am currently developing my technical profile in two complementary areas: QA Automation and Cybersecurity.
+
+My QA Automation experience includes Python, Playwright, Selenium, Pytest, REST API testing, Git and GitHub Actions. In parallel, I am building foundational cybersecurity knowledge through Cisco Networking Academy, focusing on cyber threats, vulnerabilities, network security, security monitoring and Security Operations Center concepts.
 
 I created this portfolio to showcase my ability to:
 
-- Analyze and test application functionality
-- Create structured QA documentation
-- Write automated UI and API tests
-- Build reusable automation frameworks
-- Apply Page Object Model
-- Use test fixtures and reusable helper methods
+- Investigate unexpected system and application behavior
+- Identify, reproduce and clearly document technical issues
+- Design and execute manual and automated tests
+- Build reusable UI and API automation frameworks
+- Work with Python, REST APIs and JSON data
+- Apply Page Object Model, fixtures and reusable helper methods
 - Generate and manage automated test data
 - Configure continuous integration pipelines
-- Structure technical projects clearly
 - Use Git and GitHub for version control
+- Analyze technical information and collect relevant evidence
+- Apply structured troubleshooting and analytical thinking
+- Develop foundational knowledge of cyber threats, vulnerabilities and network security
+- Build hands-on cybersecurity and SOC projects
 
-My current focus is to grow toward roles such as:
+My current career focus includes roles such as:
 
 - QA Automation Engineer
-- Software Tester with Automation skills
+- Software Test Engineer
 - Junior QA Automation Engineer
-- Junior Power BI Developer
-- Junior BI Analyst
-- Junior Data Analyst
+- Junior SOC Analyst
+- Junior Cybersecurity Analyst
+- Security Operations Analyst
+- Security Monitoring Analyst
 
+My upcoming cybersecurity projects will focus on SIEM monitoring, Windows security logs, alert investigation, phishing analysis and incident documentation.
 ---
 
 ## QA Automation Projects
